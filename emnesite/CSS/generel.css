@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+main{
+    padding: 0 1em;
+}
+header {
+  background-color: black;
+  padding: 2.5em 0;
+}
+@media(width>672px){
+.navmenu ul {
+    list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 5em;
+}
+}
+.navmenu a{
+text-decoration: none;
+color: white;
+font-size: 18px;
+font-weight: 500;
+transition: color 0.3s ease;
+}
+.navmenu a:hover{
+    color: #d3b1f5;
+}
+footer{
+    background-color: black;
+    padding: 2em 0;
+}
+@media(width>672px){
+.navmenu2 ul {
+list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 5em;
+}
+}
+.navmenu2 a{
+text-decoration: none;
+color: white;
+font-size: 18px;
+font-weight: 500;
+transition: color 0.3s ease;
+}
+.navmenu2 a:hover{
+    color: #d3b1f5;
+}
+.toplink{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+.toplink:hover{
+    color: #d3b1f5;
+}
+h1{
+    font-family: "Alegreya Sans", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+h2{
+font-family: "Chivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: italic;
+}
+h3{
+    font-family: "Alegreya Sans", sans-serif;
+  font-weight: medium;
+  font-style: normal;
+}
+p{
+  font-family: "Chivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: thin;
+  font-style: normal;  
+}
+.logo{
+font-family: "brick", sans-serif;
+font-optical-sizing: auto;
+font-weight: medium;
+font-style: normal;
+}
+@media(width>672px){
+.grid_1-1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.grid_1-2{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.grid_2-1{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.grid_1-1-1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.grey{
+    background-color: #f2f2f2;
+}
+section{
+    padding: 2em 0;
+}
+}

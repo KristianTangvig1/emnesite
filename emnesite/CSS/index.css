@@ -1,0 +1,39 @@
+@media (width>672px){
+    .item03{
+    grid-column: span 2 / 4;}
+}
+.item01 img{
+    background-color: #3837f4;
+    padding: 0 2em 3em 0;
+    border-radius: 2em;
+}
+.item04 img{
+    background-color: #d90404;
+    padding: 1em;
+    border-radius: 2em;
+    transition: 0.7s ease;
+}
+.item04 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}
+.item05 img{
+background-color: #c4d924;
+padding: 1em;
+border-radius: 2em;
+transition: 0.7s ease;
+}
+.item05 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}
+.item06 img{
+    background-color: #f55722;
+    padding: 1em;
+    border-radius: 2em;
+    transition: 0.7s ease;
+}
+.item06 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}

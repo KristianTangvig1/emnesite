@@ -1,0 +1,67 @@
+.item03 a {
+  background-color: #a6dde3;
+  align-self: center;
+  padding: 1em;
+}
+.item02 img {
+  background-color: #f55722;
+  padding: 0 0 1em 5em;
+  border-radius: 2em;
+}
+.item04 img {
+  background-color: #992a2f;
+  padding: 1em;
+  border-radius: 2em;
+}
+.item06 img{
+background-color: #f55722;
+  padding: 1em;
+  border-radius: 2em;
+  transition: 0.7s ease;
+}
+.item06 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}
+.item07 p{
+     background-color: #a6dde3;
+  text-align: center;
+  padding: 1em 0;
+}
+.item08 img{
+    background-color: #f55722;
+  padding: 1em;
+  border-radius: 2em;
+  transition: 0.7s ease;
+}
+.item08 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}
+.item08{
+    grid-column: -1/2;
+}
+.item09 p{
+         background-color: #a6dde3;
+  text-align: center;
+  padding: 1em 0;
+}
+.item09{
+    grid-column: 1/2;
+    grid-row: 2;
+}
+.item10 img{
+    background-color: #f55722;
+  padding: 1em;
+  border-radius: 2em;
+  transition: 0.7s ease;
+}
+.item10 img:hover{
+    transition: 0.7s ease;
+filter: grayscale(2);
+}
+.item11 p{
+         background-color: #a6dde3;
+  text-align: center;
+  padding: 1em 0;
+}
